@@ -1,0 +1,9 @@
+# 课程原始数据：只留本地，不上传
+data/
+
+# Notebook 与 Python 临时文件
+**/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+~$*
