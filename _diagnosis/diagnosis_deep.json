@@ -1,0 +1,293 @@
+{
+ "keydup_profile": {
+  "rows": 0,
+  "pairs": 0
+ },
+ "keydup_registry": {
+  "rows": 0,
+  "pairs": 0
+ },
+ "keydup_fin_b1": {
+  "rows": 6,
+  "pairs": 3
+ },
+ "keydup_fin_b2": {
+  "rows": 6,
+  "pairs": 3
+ },
+ "keydup_fin_pool": {
+  "rows": 3307,
+  "pairs": 1652
+ },
+ "report_id_dup": {
+  "batch1": 6,
+  "batch2": 6,
+  "cross": 3307
+ },
+ "overlap": {
+  "years": [
+   "2021",
+   "2022"
+  ],
+  "common_keys": 1649,
+  "conflicting_keys": 1649,
+  "only_b1": 3,
+  "only_b2": 5
+ },
+ "amount_unit": {
+  "b1": {
+   "万元": 3191,
+   "": 2,
+   "百万元": 2
+  },
+  "b2": {
+   "元": 1833,
+   "万元": 1648,
+   "": 2,
+   "百万元": 2
+  }
+ },
+ "empty_unit_ids": {
+  "b1": [
+   1946,
+   2764
+  ],
+  "b2": [
+   813,
+   1637
+  ]
+ },
+ "anomaly": {
+  "employees_negative_b1": 1,
+  "employees_negative_b2": 2,
+  "employees_over_100k": 2,
+  "assets_negative_b1": 3,
+  "assets_negative_b2": 3,
+  "liabilities_negative": 0,
+  "revenue_negative": 0
+ },
+ "text_dirty": {
+  "currency_symbol": 2,
+  "thousand_comma": 2,
+  "parentheses_negative": 0,
+  "sample": [
+   "¥23,210,900.000000",
+   "¥95,880,600.000000"
+  ]
+ },
+ "firm_coverage": {
+  "profile": 982,
+  "registry": 998,
+  "b1": 913,
+  "b2": 999,
+  "fin_union": 1000,
+  "profile_not_in_fin": 0,
+  "fin_not_in_profile": 18,
+  "registry_not_in_profile": 18
+ },
+ "dates": {
+  "established_unique": [
+   "2015-03-15",
+   "2018-03-15",
+   "2019-03-15",
+   "2020-03-15",
+   "2021-03-15",
+   "2022-03-15",
+   "2023-03-15",
+   "2024-03-15"
+  ],
+  "published_unique": [
+   "2015-03-16",
+   "2018-03-16",
+   "2019-03-16",
+   "2020-03-16",
+   "2021-03-16",
+   "2021-07-20",
+   "2022-03-16",
+   "2022-07-20",
+   "2023-03-16",
+   "2023-07-20",
+   "2023-08-15",
+   "2024-03-16",
+   "2024-07-20"
+  ],
+  "exit_nonnull": 49
+ },
+ "categories": {
+  "industry": {
+   "商贸业": 1295,
+   "信息业": 1279,
+   "服务业": 1277,
+   "制造业": 1265,
+   "": 128
+  },
+  "district": {
+   "西区": 1786,
+   "南区": 1775,
+   "东区": 1683
+  },
+  "enterprise_type": {
+   "国有": 1786,
+   "外资": 1775,
+   "民营": 1683
+  }
+ },
+ "full_dup_rows": {
+  "b1": [
+   {
+    "firm_id": "E000578",
+    "report_id": "REP-E000578-2021-1",
+    "report_year": "2021",
+    "amount_unit": "万元",
+    "revenue": "1464.92",
+    "net_profit": "238.63",
+    "assets": "1968.71",
+    "liabilities": "1428.71",
+    "equity": "540.0",
+    "employees": "861"
+   },
+   {
+    "firm_id": "E000473",
+    "report_id": "REP-E000473-2022-1",
+    "report_year": "2022",
+    "amount_unit": "万元",
+    "revenue": "649.24",
+    "net_profit": "101.44",
+    "assets": "935.86",
+    "liabilities": "719.84",
+    "equity": "216.02",
+    "employees": "51"
+   },
+   {
+    "firm_id": "E000260",
+    "report_id": "REP-E000260-2020-1",
+    "report_year": "2020",
+    "amount_unit": "万元",
+    "revenue": "3290.03",
+    "net_profit": "-608.9",
+    "assets": "2613.04",
+    "liabilities": "2927.96",
+    "equity": "-314.92",
+    "employees": "723"
+   },
+   {
+    "firm_id": "E000578",
+    "report_id": "REP-E000578-2021-1",
+    "report_year": "2021",
+    "amount_unit": "万元",
+    "revenue": "1464.92",
+    "net_profit": "238.63",
+    "assets": "1968.71",
+    "liabilities": "1428.71",
+    "equity": "540.0",
+    "employees": "861"
+   },
+   {
+    "firm_id": "E000473",
+    "report_id": "REP-E000473-2022-1",
+    "report_year": "2022",
+    "amount_unit": "万元",
+    "revenue": "649.24",
+    "net_profit": "101.44",
+    "assets": "935.86",
+    "liabilities": "719.84",
+    "equity": "216.02",
+    "employees": "51"
+   },
+   {
+    "firm_id": "E000260",
+    "report_id": "REP-E000260-2020-1",
+    "report_year": "2020",
+    "amount_unit": "万元",
+    "revenue": "3290.03",
+    "net_profit": "-608.9",
+    "assets": "2613.04",
+    "liabilities": "2927.96",
+    "equity": "-314.92",
+    "employees": "723"
+   }
+  ],
+  "b2": [
+   {
+    "firm_id": "E000005",
+    "report_id": "REP-E000005-2024-1",
+    "report_year": "2024",
+    "amount_unit": "元",
+    "revenue": "109889900",
+    "net_profit": "22553900",
+    "assets": "171423100",
+    "liabilities": "152294400",
+    "equity": "19128700",
+    "employees": "285"
+   },
+   {
+    "firm_id": "E000529",
+    "report_id": "REP-E000529-2021-1",
+    "report_year": "2021",
+    "amount_unit": "万元",
+    "revenue": "5194.04",
+    "net_profit": "1087.9",
+    "assets": "5484.75",
+    "liabilities": "5493.52",
+    "equity": "-8.77",
+    "employees": "246"
+   },
+   {
+    "firm_id": "E000960",
+    "report_id": "REP-E000960-2023-1",
+    "report_year": "2023",
+    "amount_unit": "元",
+    "revenue": "59096100",
+    "net_profit": "5282600",
+    "assets": "109529500",
+    "liabilities": "78607100",
+    "equity": "30922400",
+    "employees": "848"
+   },
+   {
+    "firm_id": "E000960",
+    "report_id": "REP-E000960-2023-1",
+    "report_year": "2023",
+    "amount_unit": "元",
+    "revenue": "59096100",
+    "net_profit": "5282600",
+    "assets": "109529500",
+    "liabilities": "78607100",
+    "equity": "30922400",
+    "employees": "848"
+   },
+   {
+    "firm_id": "E000529",
+    "report_id": "REP-E000529-2021-1",
+    "report_year": "2021",
+    "amount_unit": "万元",
+    "revenue": "5194.04",
+    "net_profit": "1087.9",
+    "assets": "5484.75",
+    "liabilities": "5493.52",
+    "equity": "-8.77",
+    "employees": "246"
+   },
+   {
+    "firm_id": "E000005",
+    "report_id": "REP-E000005-2024-1",
+    "report_year": "2024",
+    "amount_unit": "元",
+    "revenue": "109889900",
+    "net_profit": "22553900",
+    "assets": "171423100",
+    "liabilities": "152294400",
+    "equity": "19128700",
+    "employees": "285"
+   }
+  ]
+ },
+ "profile_periods_per_firm": {
+  "1": 43,
+  "2": 46,
+  "3": 43,
+  "4": 40,
+  "5": 40,
+  "6": 770
+ }
+}

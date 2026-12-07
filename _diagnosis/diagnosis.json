@@ -1,0 +1,759 @@
+{
+ "enterprise_profile.xlsx": {
+  "label": "左表·企业基本信息",
+  "shape": [
+   5244,
+   5
+  ],
+  "columns": [
+   "firm_id",
+   "report_year",
+   "industry",
+   "district",
+   "enterprise_type"
+  ],
+  "dtypes_raw": {
+   "firm_id": "str",
+   "report_year": "str",
+   "industry": "str",
+   "district": "str",
+   "enterprise_type": "str"
+  },
+  "null_count_raw": {
+   "firm_id": 0,
+   "report_year": 0,
+   "industry": 128,
+   "district": 0,
+   "enterprise_type": 0
+  },
+  "full_duplicates": 0,
+  "duplicate_rows_sample": [],
+  "per_column": {
+   "firm_id": {
+    "unique": 982,
+    "top5": {
+     "E000001": 6,
+     "E000002": 6,
+     "E000003": 6,
+     "E000004": 6,
+     "E000005": 6
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   },
+   "report_year": {
+    "unique": 6,
+    "top5": {
+     "2024": 950,
+     "2023": 923,
+     "2022": 895,
+     "2021": 862,
+     "2020": 828
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     2019.0,
+     2024.0,
+     0
+    ]
+   },
+   "industry": {
+    "unique": 5,
+    "top5": {
+     "商贸业": 1295,
+     "信息业": 1279,
+     "服务业": 1277,
+     "制造业": 1265,
+     "": 128
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {
+     "": 128
+    },
+    "non_numeric_text": {
+     "商贸业": 1295,
+     "信息业": 1279,
+     "服务业": 1277,
+     "制造业": 1265
+    },
+    "numeric_range": null
+   },
+   "district": {
+    "unique": 3,
+    "top5": {
+     "西区": 1786,
+     "南区": 1775,
+     "东区": 1683
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   },
+   "enterprise_type": {
+    "unique": 3,
+    "top5": {
+     "国有": 1786,
+     "外资": 1775,
+     "民营": 1683
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   }
+  },
+  "key_candidates": [
+   "firm_id"
+  ]
+ },
+ "enterprise_registry.csv": {
+  "label": "名录·重点企业",
+  "shape": [
+   998,
+   5
+  ],
+  "columns": [
+   "firm_id",
+   "firm_name",
+   "established_date",
+   "exit_date",
+   "published_date"
+  ],
+  "dtypes_raw": {
+   "firm_id": "str",
+   "firm_name": "str",
+   "established_date": "str",
+   "exit_date": "str",
+   "published_date": "str"
+  },
+  "null_count_raw": {
+   "firm_id": 0,
+   "firm_name": 0,
+   "established_date": 0,
+   "exit_date": 949,
+   "published_date": 0
+  },
+  "full_duplicates": 0,
+  "duplicate_rows_sample": [],
+  "per_column": {
+   "firm_id": {
+    "unique": 998,
+    "top5": {
+     "E000001": 1,
+     "E000002": 1,
+     "E000003": 1,
+     "E000004": 1,
+     "E000005": 1
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   },
+   "firm_name": {
+    "unique": 995,
+    "top5": {
+     "模拟华新实业有限公司": 2,
+     "模拟恒远服务有限公司": 2,
+     "模拟宏达商贸有限公司": 2,
+     "模拟企业0001有限公司": 1,
+     "模拟企业0002": 1
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   },
+   "established_date": {
+    "unique": 8,
+    "top5": {
+     "2015-03-15": 698,
+     "2018-03-15": 43,
+     "2019-03-15": 43,
+     "2020-03-15": 43,
+     "2021-03-15": 43
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   },
+   "exit_date": {
+    "unique": 5,
+    "top5": {
+     "": 949,
+     "2024-06-30": 18,
+     "2023-06-30": 15,
+     "2022-06-30": 9,
+     "2021-06-30": 7
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {
+     "": 949
+    },
+    "non_numeric_text": {
+     "2024-06-30": 18,
+     "2023-06-30": 15,
+     "2022-06-30": 9,
+     "2021-06-30": 7
+    },
+    "numeric_range": null
+   },
+   "published_date": {
+    "unique": 13,
+    "top5": {
+     "2015-03-16": 670,
+     "2020-03-16": 36,
+     "2023-08-15": 35,
+     "2021-03-16": 35,
+     "2022-03-16": 35
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   }
+  },
+  "key_candidates": [
+   "firm_id"
+  ]
+ },
+ "financial_batch_1.csv": {
+  "label": "右表·财务指标第1批",
+  "shape": [
+   3195,
+   10
+  ],
+  "columns": [
+   "firm_id",
+   "report_id",
+   "report_year",
+   "amount_unit",
+   "revenue",
+   "net_profit",
+   "assets",
+   "liabilities",
+   "equity",
+   "employees"
+  ],
+  "dtypes_raw": {
+   "firm_id": "str",
+   "report_id": "str",
+   "report_year": "str",
+   "amount_unit": "str",
+   "revenue": "str",
+   "net_profit": "str",
+   "assets": "str",
+   "liabilities": "str",
+   "equity": "str",
+   "employees": "str"
+  },
+  "null_count_raw": {
+   "firm_id": 0,
+   "report_id": 0,
+   "report_year": 0,
+   "amount_unit": 2,
+   "revenue": 90,
+   "net_profit": 62,
+   "assets": 0,
+   "liabilities": 0,
+   "equity": 0,
+   "employees": 0
+  },
+  "full_duplicates": 3,
+  "duplicate_rows_sample": [
+   {
+    "firm_id": "E000578",
+    "report_id": "REP-E000578-2021-1",
+    "report_year": "2021",
+    "amount_unit": "万元",
+    "revenue": "1464.92",
+    "net_profit": "238.63",
+    "assets": "1968.71",
+    "liabilities": "1428.71",
+    "equity": "540.0",
+    "employees": "861"
+   },
+   {
+    "firm_id": "E000473",
+    "report_id": "REP-E000473-2022-1",
+    "report_year": "2022",
+    "amount_unit": "万元",
+    "revenue": "649.24",
+    "net_profit": "101.44",
+    "assets": "935.86",
+    "liabilities": "719.84",
+    "equity": "216.02",
+    "employees": "51"
+   },
+   {
+    "firm_id": "E000260",
+    "report_id": "REP-E000260-2020-1",
+    "report_year": "2020",
+    "amount_unit": "万元",
+    "revenue": "3290.03",
+    "net_profit": "-608.9",
+    "assets": "2613.04",
+    "liabilities": "2927.96",
+    "equity": "-314.92",
+    "employees": "723"
+   }
+  ],
+  "per_column": {
+   "firm_id": {
+    "unique": 913,
+    "top5": {
+     "E000578": 5,
+     "E000260": 5,
+     "E000996": 4,
+     "E000995": 4,
+     "E000989": 4
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   },
+   "report_id": {
+    "unique": 3192,
+    "top5": {
+     "REP-E000578-2021-1": 2,
+     "REP-E000473-2022-1": 2,
+     "REP-E000260-2020-1": 2,
+     "REP-E000999-2022-1": 1,
+     "REP-E000998-2022-1": 1
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   },
+   "report_year": {
+    "unique": 4,
+    "top5": {
+     "2022": 845,
+     "2021": 809,
+     "2020": 788,
+     "2019": 753
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     2019.0,
+     2022.0,
+     0
+    ]
+   },
+   "amount_unit": {
+    "unique": 3,
+    "top5": {
+     "万元": 3191,
+     "": 2,
+     "百万元": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {
+     "": 2
+    },
+    "non_numeric_text": {
+     "万元": 3191,
+     "百万元": 2
+    },
+    "numeric_range": null
+   },
+   "revenue": {
+    "unique": 3066,
+    "top5": {
+     "": 90,
+     "0.0": 28,
+     "1464.92": 2,
+     "649.24": 2,
+     "3290.03": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {
+     "": 90,
+     "NA": 2,
+     "N/A": 1
+    },
+    "non_numeric_text": null,
+    "numeric_range": [
+     0.0,
+     595413.0,
+     93
+    ]
+   },
+   "net_profit": {
+    "unique": 3106,
+    "top5": {
+     "": 62,
+     "-24.75": 3,
+     "238.63": 2,
+     "101.44": 2,
+     "-608.9": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {
+     "": 62
+    },
+    "non_numeric_text": null,
+    "numeric_range": [
+     -15484.29,
+     42273.85,
+     62
+    ]
+   },
+   "assets": {
+    "unique": 3160,
+    "top5": {
+     "0.0": 32,
+     "1968.71": 2,
+     "935.86": 2,
+     "2613.04": 2,
+     "2831.28": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     -12478.91,
+     159523.31,
+     0
+    ]
+   },
+   "liabilities": {
+    "unique": 3155,
+    "top5": {
+     "0.0": 32,
+     "1428.71": 2,
+     "719.84": 2,
+     "2927.96": 2,
+     "959.69": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     0.0,
+     167261.81,
+     0
+    ]
+   },
+   "equity": {
+    "unique": 3154,
+    "top5": {
+     "0.0": 32,
+     "540.0": 2,
+     "216.02": 2,
+     "-314.92": 2,
+     "-327.53": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     -17248.48,
+     77297.0,
+     0
+    ]
+   },
+   "employees": {
+    "unique": 868,
+    "top5": {
+     "0": 32,
+     "248": 11,
+     "817": 11,
+     "104": 10,
+     "487": 10
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     -5.0,
+     9055.38,
+     0
+    ]
+   }
+  },
+  "key_candidates": [
+   "firm_id",
+   "report_id"
+  ]
+ },
+ "financial_batch_2.xlsx": {
+  "label": "右表·财务指标第2批",
+  "shape": [
+   3485,
+   10
+  ],
+  "columns": [
+   "firm_id",
+   "report_id",
+   "report_year",
+   "amount_unit",
+   "revenue",
+   "net_profit",
+   "assets",
+   "liabilities",
+   "equity",
+   "employees"
+  ],
+  "dtypes_raw": {
+   "firm_id": "str",
+   "report_id": "str",
+   "report_year": "str",
+   "amount_unit": "str",
+   "revenue": "str",
+   "net_profit": "str",
+   "assets": "str",
+   "liabilities": "str",
+   "equity": "str",
+   "employees": "str"
+  },
+  "null_count_raw": {
+   "firm_id": 0,
+   "report_id": 0,
+   "report_year": 0,
+   "amount_unit": 2,
+   "revenue": 110,
+   "net_profit": 78,
+   "assets": 0,
+   "liabilities": 0,
+   "equity": 0,
+   "employees": 0
+  },
+  "full_duplicates": 3,
+  "duplicate_rows_sample": [
+   {
+    "firm_id": "E000960",
+    "report_id": "REP-E000960-2023-1",
+    "report_year": "2023",
+    "amount_unit": "元",
+    "revenue": "59096100",
+    "net_profit": "5282600",
+    "assets": "109529500",
+    "liabilities": "78607100",
+    "equity": "30922400",
+    "employees": "848"
+   },
+   {
+    "firm_id": "E000529",
+    "report_id": "REP-E000529-2021-1",
+    "report_year": "2021",
+    "amount_unit": "万元",
+    "revenue": "5194.04",
+    "net_profit": "1087.9",
+    "assets": "5484.75",
+    "liabilities": "5493.52",
+    "equity": "-8.77",
+    "employees": "246"
+   },
+   {
+    "firm_id": "E000005",
+    "report_id": "REP-E000005-2024-1",
+    "report_year": "2024",
+    "amount_unit": "元",
+    "revenue": "109889900",
+    "net_profit": "22553900",
+    "assets": "171423100",
+    "liabilities": "152294400",
+    "equity": "19128700",
+    "employees": "285"
+   }
+  ],
+  "per_column": {
+   "firm_id": {
+    "unique": 999,
+    "top5": {
+     "E000005": 5,
+     "E000529": 5,
+     "E000960": 5,
+     "E000996": 4,
+     "E000995": 4
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   },
+   "report_id": {
+    "unique": 3482,
+    "top5": {
+     "REP-E000005-2024-1": 2,
+     "REP-E000529-2021-1": 2,
+     "REP-E000960-2023-1": 2,
+     "REP-E001000-2024-1": 1,
+     "REP-E001000-2023-1": 1
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": null
+   },
+   "report_year": {
+    "unique": 4,
+    "top5": {
+     "2024": 922,
+     "2023": 908,
+     "2022": 844,
+     "2021": 811
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     2021.0,
+     2024.0,
+     0
+    ]
+   },
+   "amount_unit": {
+    "unique": 4,
+    "top5": {
+     "元": 1833,
+     "万元": 1648,
+     "": 2,
+     "百万元": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {
+     "": 2
+    },
+    "non_numeric_text": {
+     "元": 1833,
+     "万元": 1648,
+     "百万元": 2
+    },
+    "numeric_range": null
+   },
+   "revenue": {
+    "unique": 3337,
+    "top5": {
+     "": 110,
+     "0": 18,
+     "0.0": 15,
+     "--": 3,
+     "109889900": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {
+     "": 110,
+     "--": 3,
+     "N/A": 1
+    },
+    "non_numeric_text": {
+     "¥23,210,900.000000": 1,
+     "¥95,880,600.000000": 1
+    },
+    "numeric_range": [
+     0.0,
+     5193510000.0,
+     116
+    ]
+   },
+   "net_profit": {
+    "unique": 3382,
+    "top5": {
+     "": 78,
+     "22553900": 2,
+     "1087.9": 2,
+     "5282600": 2,
+     "240700": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {
+     "": 78
+    },
+    "non_numeric_text": null,
+    "numeric_range": [
+     -249754200.0,
+     292839300.0,
+     78
+    ]
+   },
+   "assets": {
+    "unique": 3450,
+    "top5": {
+     "0": 19,
+     "0.0": 15,
+     "171423100": 2,
+     "5484.75": 2,
+     "109529500": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     -79473500.0,
+     1426671000.0,
+     0
+    ]
+   },
+   "liabilities": {
+    "unique": 3446,
+    "top5": {
+     "0": 19,
+     "0.0": 15,
+     "152294400": 2,
+     "5493.52": 2,
+     "78607100": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     0.0,
+     1651302800.0,
+     0
+    ]
+   },
+   "equity": {
+    "unique": 3442,
+    "top5": {
+     "0": 19,
+     "0.0": 15,
+     "19128700": 2,
+     "-8.77": 2,
+     "30922400": 2
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     -271810500.0,
+     910384400.0,
+     0
+    ]
+   },
+   "employees": {
+    "unique": 877,
+    "top5": {
+     "0": 36,
+     "62": 11,
+     "848": 10,
+     "649": 10,
+     "436": 10
+    },
+    "leading_or_trailing_space": 0,
+    "placeholder_like": {},
+    "non_numeric_text": null,
+    "numeric_range": [
+     -5.0,
+     318007500.0,
+     0
+    ]
+   }
+  },
+  "key_candidates": [
+   "firm_id",
+   "report_id"
+  ]
+ }
+}
