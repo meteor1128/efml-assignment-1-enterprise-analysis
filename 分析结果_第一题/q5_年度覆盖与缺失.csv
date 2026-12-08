@@ -1,0 +1,8 @@
+report_year,n_records,revenue_missing,net_profit_missing,assets_missing,liabilities_missing,equity_missing,employees_missing,industry_missing,industry_matched_but_null,profile_unmatched,registry_unmatched
+2019,753,21,20,4,4,4,1,19,19,0,2
+2020,787,31,16,2,2,2,3,22,20,2,2
+2021,812,20,17,0,0,0,0,29,20,9,2
+2022,845,23,11,0,0,0,0,32,20,12,2
+2023,907,39,29,5,5,5,2,40,22,18,2
+2024,921,33,23,3,3,3,4,40,23,17,1
+合计,5025,167,116,14,14,14,10,182,124,58,11
